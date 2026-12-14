@@ -1,0 +1,18 @@
+# Windows / Editor
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Office temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local demo sandbox (created by demo/setup_training.ps1)
+gitTraining/.git/
